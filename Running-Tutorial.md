@@ -15,7 +15,7 @@ First, provide this _environment_ variables:
 
 Do not forget to include the driver dependency via gradle, Postgres included by default
 
-### Current Schema
+### Current Schema 2.0-alpha
 > it will be created automatically on first start, but in case it will be changed during releases you have to update schema manually. Note that there are no plans for compatibility or DB migrations
 
 Table `states`: <br>
@@ -36,6 +36,7 @@ participateButton | TEXT NOT NULL
 languageCode | TEXT DEFAULT NULL
 winnerId | BIGINT DEFAULT NULL
 raffleDate | TEXT DEFAULT NULL
+winnersCount | INT NOT NULL
 
 Table `giveaways_active_messages`:
 
@@ -51,3 +52,10 @@ field | type
 ---|---
 userId | BIGINT NOT NULL
 languageCode | TEXT NOT NULL
+
+Table `winners`:
+
+field | type
+---|---
+giveawayId | BIGINT NOT NULL
+winnerId | BIGINT NOT NULL
