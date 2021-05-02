@@ -5,6 +5,8 @@ To run this bot by yourself provide the bot token with `BOT_TOKEN` environment v
 
 You can also specify `LOG_CHAT_ID` if you want to send crashes to some chat.
 
+Since 2.0 version, there is also `RANDOM_ORG_API_KEY` variable required from [api.random.org](https://api.random.org)
+
 ## Database Setup
 
 First, provide this _environment_ variables:
