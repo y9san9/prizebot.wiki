@@ -17,7 +17,7 @@ First, provide this _environment_ variables:
 
 Do not forget to include the driver dependency via gradle, Postgres included by default
 
-### Current Schema 2.0-M1
-> It will be created automatically on first start, but in case it will be changed during releases you have to update schema manually. Note that there are plans for DB migrations [#46](https://github.com/y9san9/prizebot/issues/46) later
+## Schema
+    Created automatically. Since 2.0 version, there are also auto migrations of schema for releases.
 
-[Schema omitted because there are too many tables, so migrations now has more priority]
+> **Note**: There are migrations **only** for releases because official instance deployed on release only. So if you trying to deploy bot from last commit, incomplete migration will be applied (`21-22` for example) and if there will be added some other changes in `21-22` migration, program won't apply them since the `21-22` migration was already applied. This has been done for decreasing migrations count.
